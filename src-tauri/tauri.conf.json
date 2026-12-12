@@ -1,0 +1,27 @@
+{
+  "productName": "WAWex",
+  "version": "0.2.0",
+  "identifier": "com.rustwhatsapp.dev",
+  "build": {
+    "frontendDist": "../ui"
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all",
+    "icon": ["icons/icon.ico", "icons/icon.png"]
+  },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [
+      {
+        "label": "main",
+        "title": "WAWex",
+        "width": 1120,
+        "height": 740,
+        "minWidth": 820,
+        "minHeight": 560,
+        "resizable": true
+      }
+    ]
+  }
+}

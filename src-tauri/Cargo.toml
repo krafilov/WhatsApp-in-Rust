@@ -1,0 +1,29 @@
+[package]
+name = "app"
+version = "0.2.0"
+description = "Rust WhatsApp Desktop Client (Tauri v2 + whatsapp-rust 0.7)"
+authors = ["WAWex"]
+license = ""
+repository = ""
+edition = "2024"
+rust-version = "1.90"
+
+[lib]
+name = "app_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2.7.6", features = [] }
+
+[dependencies]
+serde_json = "1.0"
+serde = { version = "1.0", features = ["derive"] }
+log = "0.4"
+tauri = { version = "2.12.7", features = [] }
+tauri-plugin-log = "2"
+tauri-plugin-notification = "2"
+notify-rust = "4"
+sha2 = "0.10"
+whatsapp-rust = "0.7"
+tokio = { version = "1", features = ["full"] }
+qrcodegen = "1.8"

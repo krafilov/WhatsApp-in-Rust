@@ -1,0 +1,10 @@
+[package]
+name = "rust_whatsapp_client"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+whatsapp-rust = "0.7"
+tokio = { version = "1", features = ["full"] }
+qrcodegen = "1.8" # библиотека для генерации QR кода в консоли
+tauri = "2.0"
